@@ -1,0 +1,13 @@
+<svg viewBox="0 0 520 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">ABC Construct &amp; Logistic</title>
+  <g transform="translate(10,10)">
+    <path d="M70,4 L128,28 L128,72 C128,108 102,128 70,140 C38,128 12,108 12,72 L12,28 Z"
+          fill="#16213E" stroke="#2F6F62" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M40,70 L60,96 L102,42" fill="none" stroke="#B8823C" stroke-width="11"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="102" cy="42" r="4.5" fill="#B8823C"/>
+  </g>
+  <text x="152" y="70" font-family="'Fraunces', Georgia, serif" font-weight="700" font-size="54" fill="#16213E">ABC</text>
+  <text x="152" y="98" font-family="'Inter', Arial, sans-serif" font-weight="600" font-size="18" letter-spacing="2.5" fill="#B8823C">CONSTRUCT</text>
+  <text x="152" y="120" font-family="'Inter', Arial, sans-serif" font-weight="600" font-size="18" letter-spacing="2.5" fill="#2F6F62">&amp; LOGISTIC</text>
+</svg>
